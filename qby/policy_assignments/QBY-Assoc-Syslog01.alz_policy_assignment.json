@@ -11,6 +11,7 @@
     "displayName": "QBY - Associate Linux Syslog DCR 01",
     "description": "Associates eligible Linux machines with supplemental Basic Monitoring Syslog DCR 01. Does not install AMA.",
     "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/2ea82cdd-f2e8-4500-af75-67a2e084ca74",
+    "definitionVersion": "6.*.*",
     "scope": "/providers/Microsoft.Management/managementGroups/placeholder",
     "enforcementMode": "DoNotEnforce",
     "parameters": {
