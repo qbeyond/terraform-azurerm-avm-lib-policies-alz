@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/policy_assignment.json",
+  "name": "QBY-Assoc-Syslog02",
+  "type": "Microsoft.Authorization/policyAssignments",
+  "apiVersion": "2022-06-01",
+  "location": "${starter_location_01}",
+  "identity": {
+    "type": "SystemAssigned"
+  },
+  "properties": {
+    "displayName": "QBY - Associate Linux Syslog DCR 02",
+    "description": "Associates eligible Linux machines with supplemental Basic Monitoring Syslog DCR 02. Does not install AMA.",
+    "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/2ea82cdd-f2e8-4500-af75-67a2e084ca74",
+    "scope": "/providers/Microsoft.Management/managementGroups/placeholder",
+    "enforcementMode": "DoNotEnforce",
+    "parameters": {
+      "effect": {
+        "value": "DeployIfNotExists"
+      },
+      "resourceType": {
+        "value": "Microsoft.Insights/dataCollectionRules"
+      },
+      "scopeToSupportedImages": {
+        "value": true
+      },
+      "listOfLinuxImageIdToInclude": {
+        "value": []
+      }
+    }
+  }
+}

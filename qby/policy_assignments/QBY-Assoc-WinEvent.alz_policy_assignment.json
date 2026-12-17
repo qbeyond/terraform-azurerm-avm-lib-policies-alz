@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/policy_assignment.json",
+  "name": "QBY-Assoc-WinEvent",
+  "type": "Microsoft.Authorization/policyAssignments",
+  "apiVersion": "2022-06-01",
+  "location": "${starter_location_01}",
+  "identity": {
+    "type": "SystemAssigned"
+  },
+  "properties": {
+    "displayName": "QBY - Associate Windows EventLogBasic DCR",
+    "description": "Associates eligible Windows machines with the supplemental Basic Monitoring Event Log DCR. Does not install AMA.",
+    "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/eab1f514-22e3-42e3-9a1f-e1dc9199355c",
+    "scope": "/providers/Microsoft.Management/managementGroups/placeholder",
+    "enforcementMode": "DoNotEnforce",
+    "parameters": {
+      "effect": {
+        "value": "DeployIfNotExists"
+      },
+      "resourceType": {
+        "value": "Microsoft.Insights/dataCollectionRules"
+      },
+      "scopeToSupportedImages": {
+        "value": true
+      },
+      "listOfWindowsImageIdToInclude": {
+        "value": []
+      }
+    }
+  }
+}
