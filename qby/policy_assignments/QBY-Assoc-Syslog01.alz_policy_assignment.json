@@ -13,7 +13,7 @@
     "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/2ea82cdd-f2e8-4500-af75-67a2e084ca74",
     "definitionVersion": "6.*.*",
     "scope": "/providers/Microsoft.Management/managementGroups/placeholder",
-    "enforcementMode": "DoNotEnforce",
+    "enforcementMode": "Default",
     "parameters": {
       "effect": {
         "value": "DeployIfNotExists"
