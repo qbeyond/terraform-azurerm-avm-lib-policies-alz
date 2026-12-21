@@ -18,10 +18,10 @@ This Policy's require the implementation of the Microsoft built-in Policy's "Dep
 provider "alz" {
   library_references = [
     {
-      custom_url = "github.com/qbeyond/terraform-azurerm-avm-lib-policies-alz//qby?ref=v1.0.0" # Custom policies by QBY
+      custom_url = "github.com/qbeyond/terraform-azurerm-avm-lib-policies-alz//qby" # Custom policies by QBY
     },
     {
-      custom_url = "github.com/qbeyond/terraform-azurerm-avm-lib-policies-alz//alz_extend?ref=v1.0.0" # Extends default Microsoft library
+      custom_url = "github.com/qbeyond/terraform-azurerm-avm-lib-policies-alz//alz_extend" # Extends default Microsoft library
     }
   ]
 }
