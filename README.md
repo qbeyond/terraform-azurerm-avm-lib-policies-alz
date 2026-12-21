@@ -5,6 +5,13 @@ that was based off the (now deprecated) [Cloud Adoption Framework](https://githu
 It instead enriches the new [Azure Landing Zone Accelerator](https://azure.github.io/Azure-Landing-Zones/accelerator/) with useful
 Azure policy definitions and assignments, provided by q.beyond.
 
+## Policy's with Special Requirements
+
+This Policy's require the implementation of the Microsoft built-in Policy's "Deploy-VM-Monitoring", "Deploy-VMSS-Monitoring", "Deploy-vmHybr-Monitoring"
+- QBY - Associate Linux Syslog DCR 01
+- QBY - Associate Linux Syslog DCR 02
+- QBY - Associate Windows EventLogBasic DCR
+
 ## Usage
 
 ```
